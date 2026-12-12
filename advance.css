@@ -1,0 +1,41 @@
+*{
+    margin:0;
+    font-family: Arial;
+    overflow-x: hidden;
+    overflow-y: hidden;
+}
+
+.top3 h1{
+  margin: 0;
+  color:rgb(20, 20, 61);
+}
+.top3{
+    height: 100px;
+    text-align: center;
+    display: flex;
+    padding-left: 20px;
+    background-color: cadetblue;
+}
+.top3 i{
+    font-size: 45px;
+    color:rgb(20, 20, 61)
+}
+.search3{
+    width:1000px;
+    height: 45px;
+    border-left: 50px;
+    display: flex;
+    padding-left: 100px;
+}
+.advance{ 
+    position: fixed;
+    top: 100px;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    width: 100%;
+    text-align: center;
+    align-items: center;
+    padding-top: 50px;
+    background-color: rgb(221, 233, 233);
+}

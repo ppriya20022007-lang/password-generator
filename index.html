@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>passwor generator</title>
+    <link rel="stylesheet" href="style.css">
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.css" integrity="sha512-Z0kTB03S7BU+JFU0nw9mjSBcRnZm2Bvm0tzOX9/OuOuz01XQfOpa0w/N9u6Jf2f1OAdegdIPWZ9nIZZ+keEvBw==" crossorigin="anonymous" referrerpolicy="no-referrer">
+</head>
+<body>
+   <div class="top">
+    <i class="fa-solid fa-lock"></i>
+    <h1>passwor generator</h1>
+    <div class="search">
+        <select>
+            <option value="all">all</option>
+        </select>
+        <input placeholder="search here">
+       <div class="bar">
+        <i class="fa-sharp fa-solid fa-magnifying-glass"></i>
+       </div>
+    </div>
+   </div>
+   <div class="all">
+    <h1>select your level here</h1>
+        <div class="select">
+             <select id="category" onchange="openpage()">
+             <option value="">select your level</option>
+             <option value="basic">basic</option>
+             <option value="intermediate">intermediate</option>
+             <option value="advance">advance</option>
+             </select>
+         </div>
+   </div>
+<script src="first.js"></script>
+</body>
+</html>

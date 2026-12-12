@@ -1,0 +1,47 @@
+*{
+    margin:0;
+    font-family: Arial;
+    overflow-x: hidden;
+    overflow-y: hidden;
+}
+
+.top h1{
+  margin: 0;
+  color:rgb(20, 20, 61);
+}
+.top{
+    height: 100px;
+    text-align: center;
+    display: flex;
+    padding-left: 20px;
+    background-color: cadetblue;
+}
+.top i{
+    font-size: 45px;
+    color:rgb(20, 20, 61)
+}
+.search{
+    width:1000px;
+    height: 45px;
+    border-left: 50px;
+    display: flex;
+    padding-left: 100px;
+}
+.all {
+    position: fixed;
+    top: 100px;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    width: 100%;
+    background-color: black;
+}
+.select{
+     text-align: center;
+     padding-top: 100px;
+     color:white;
+}
+.all h1{
+    text-align: center;
+    color:white
+}
